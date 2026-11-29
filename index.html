@@ -92,6 +92,10 @@
                     <p>オンライン開催<br>（気軽に参加）</p>
                 </div>
                 <div class="event-detail">
+                    <h3>🎯 第17回</h3>
+                    <p>2026年11月29日（日）<br>21:30〜22:44</p>
+                </div>
+                <div class="event-detail">
                     <h3>🎯 第16回</h3>
                     <p>2026年10月25日（日）<br>21:30〜22:32</p>
                 </div>
@@ -193,6 +197,109 @@
                     <div class="feature-icon">❓</div>
                     <h3>課題・困りごと</h3>
                     <p>生成AI活用で困っていることや課題を共有し、みんなで解決策を考えます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 第17回の内容セクション -->
+    <section class="section" id="vol17-content">
+        <div class="container">
+            <h2 class="section-title">第17回の内容はこちら</h2>
+            <div class="vol1-content">
+                <div class="vol1-image">
+                    <img src="cameet17.png" alt="第17回生成AIキャッチアップ会の内容まとめ" class="vol1-summary-image">
+                </div>
+                <div class="vol1-details">
+                    <div class="vol1-info">
+                        <h3>📅 開催日時</h3>
+                        <p>2026年11月29日（日）21:30-22:44</p>
+                    </div>
+
+                    <div class="vol1-topics">
+                        <h3>🎯 主な話題</h3>
+                        <div class="topic-grid">
+                            <div class="topic-item">
+                                <div class="topic-icon">🤖</div>
+                                <div class="topic-content">
+                                    <h4>日常利用：ボットを生活の相棒に</h4>
+                                    <p>予定・リマインダー、天気や交通の確認、旅行やチケットの取得タイミング、買い物の比較に使う。QRメニューの注文代行も</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">🔀</div>
+                                <div class="topic-content">
+                                    <h4>ボットの使い分けと入口設計</h4>
+                                    <p>Meta系は生活や予定、Grok系はSNSや社内情報の検索に強い。入口のボットから、難しい作業はClaude Codeなどへ振り分ける構成</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">⚠️</div>
+                                <div class="topic-content">
+                                    <h4>権限と監視コスト</h4>
+                                    <p>知らないうちに外部コミュニティへ参加申請が送られる事例も。監視は15〜30分おきで変化時のみ通知にすると、トークン消費を抑えやすい</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">🔑</div>
+                                <div class="topic-content">
+                                    <h4>パスワード管理の見直し</h4>
+                                    <p>1Passwordを経由してボットにログインさせる運用が紹介された。流出を前提に、使い回しをやめ、銀行などの重要なサービスから個別に変える</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">💴</div>
+                                <div class="topic-content">
+                                    <h4>年額契約と料金体系の変化</h4>
+                                    <p>ブラックフライデーの年額割引は魅力的だが、契約期間中のモデル性能や利用条件の変化に備える必要がある。Cursorは30ドルからの新プランへ移行</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">🧠</div>
+                                <div class="topic-content">
+                                    <h4>モデル比較と役割分担</h4>
+                                    <p>Claude Codeで実装し、Codexにレビューさせる組み合わせが支持された。Geminiは日本語の文章出力が自然だが、プログラミングでは一歩譲るという評価</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">🧩</div>
+                                <div class="topic-content">
+                                    <h4>複数AIを一画面で：Orca</h4>
+                                    <p>複数のAI契約を一つの画面で切り替えられるオープンソースのツール。Tailscaleで自宅のPCと外出先をつなぎ、プルリクエストの自動マージまで任せる例も</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">🔍</div>
+                                <div class="topic-content">
+                                    <h4>ディープリサーチ手法の公開</h4>
+                                    <p>複数の視点で並列に検索する手法がオープンソースのリポジトリとして公開された。中身は短いプロンプトに近く、既存のボットに取り入れやすい</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="vol1-highlights">
+                        <h3>💡 技術的な発見・Tips</h3>
+                        <ul class="highlights-list">
+                            <li><strong>ボットの入口化</strong>：予定や連絡の入口をボットに集め、作業ごとに適したモデルへ振り分ける使い方が定着しつつある</li>
+                            <li><strong>権限の範囲</strong>：支払いや申請を伴う操作には上限と承認を設け、本人の知らないところで動かないようにする</li>
+                            <li><strong>監視の設計</strong>：定期的な監視は頻度を下げ、変化があったときだけ通知させるとトークンの消費を抑えられる</li>
+                            <li><strong>年額契約</strong>：割引は大きいが、性能変化や利用条件の変更を契約前に確認しておく</li>
+                            <li><strong>Orca</strong>：複数の定額契約を一画面で使え、APIを使わずに作業を回せる点が注目された</li>
+                            <li><strong>ハードウェア</strong>：眼鏡型や専用端末がAIの新たな入口になるのでは、という見立ても出た</li>
+                        </ul>
+                    </div>
+
+                    <div class="vol1-decisions">
+                        <h3>📋 印象的な発言・気づき</h3>
+                        <ul class="decisions-list">
+                            <li>ボットは、連絡・予定・買い物・予約といった日常作業の入口として使われ始めている</li>
+                            <li>便利さと引き換えに、どの作業を任せ、どの権限を渡すかを先に決めておく必要がある</li>
+                            <li>無料枠や割引は魅力的だが、サービス側の料金体系の変化を前提に使い続けることが大切</li>
+                            <li>パスワードは流出を前提に、使い回しを避けて重要なサービスから見直すべき</li>
+                            <li>ディープリサーチのような調査の手法も、オープンソースとして共有されるようになっている</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
