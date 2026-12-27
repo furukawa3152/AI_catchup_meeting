@@ -92,6 +92,10 @@
                     <p>オンライン開催<br>（気軽に参加）</p>
                 </div>
                 <div class="event-detail">
+                    <h3>🎯 第18回</h3>
+                    <p>2026年12月27日（日）<br>21:30〜22:42</p>
+                </div>
+                <div class="event-detail">
                     <h3>🎯 第17回</h3>
                     <p>2026年11月29日（日）<br>21:30〜22:44</p>
                 </div>
@@ -197,6 +201,107 @@
                     <div class="feature-icon">❓</div>
                     <h3>課題・困りごと</h3>
                     <p>生成AI活用で困っていることや課題を共有し、みんなで解決策を考えます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 第18回の内容セクション -->
+    <section class="section" id="vol18-content">
+        <div class="container">
+            <h2 class="section-title">第18回の内容はこちら</h2>
+            <div class="vol1-content">
+                <div class="vol1-image">
+                    <img src="cameet18.png" alt="第18回生成AIキャッチアップ会の内容まとめ" class="vol1-summary-image">
+                </div>
+                <div class="vol1-details">
+                    <div class="vol1-info">
+                        <h3>📅 開催日時</h3>
+                        <p>2026年12月27日（日）21:30-22:42</p>
+                    </div>
+
+                    <div class="vol1-topics">
+                        <h3>🎯 主な話題</h3>
+                        <div class="topic-grid">
+                            <div class="topic-item">
+                                <div class="topic-icon">🤖</div>
+                                <div class="topic-content">
+                                    <h4>先回りして提案するAIボット</h4>
+                                    <p>カレンダー登録の漏れや入金期限に自ら気づき、提案や通知を行う。過去の情報や予定をもとに、発表やイベントの案を出す使い方も共有された</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">🔗</div>
+                                <div class="topic-content">
+                                    <h4>Museの活用とデータ利用</h4>
+                                    <p>Facebookの投稿1年分から活動をまとめたり、Three.jsで3Dの部屋を作ったりできる。一方、広告へのデータ利用を心配する声も出た</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">🎁</div>
+                                <div class="topic-content">
+                                    <h4>懸賞応募の自動化と権限管理</h4>
+                                    <p>ボットが懸賞を探して応募する事例が共有された。渡す権限と個人情報を限定し、最終的な承認は人が行う方法が挙がった</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">🔎</div>
+                                <div class="topic-content">
+                                    <h4>情報収集の得意・不得意</h4>
+                                    <p>複数サイトを横断する調査は得意。画像のチラシから価格を読み取る作業はトークン消費が大きく、テキスト形式のデータの方が扱いやすい</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">📝</div>
+                                <div class="topic-content">
+                                    <h4>文体とコンテキストの蓄積・移行</h4>
+                                    <p>ChatGPTのコンテキストをCodexから参照できない場合がある。背景や文体を書き出してファイルに保存し、過去の文章をスキル化する方法が提案された</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">✍️</div>
+                                <div class="topic-content">
+                                    <h4>AIによるライティングとAIスロップ</h4>
+                                    <p>情報整理や速報性の高いレポートはAIと相性がよい。感情や体験を伝える文章は自分の言葉で書きたいという意見や、AI特有の表現への違和感が話題になった</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">🖥️</div>
+                                <div class="topic-content">
+                                    <h4>シミュレーター制作とクラウド開発環境</h4>
+                                    <p>Claudeでシミュレーターを作る事例が共有された。Grok Build／Cursorのクラウド開発環境では、Linuxに加えてMacとWindowsも使えるようになった</p>
+                                </div>
+                            </div>
+                            <div class="topic-item">
+                                <div class="topic-icon">📚</div>
+                                <div class="topic-content">
+                                    <h4>RAGによる社内検索</h4>
+                                    <p>RAGは現在も有効で、特に外部に出せない情報を扱う企業向けの社内検索システムでよく使われている</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="vol1-highlights">
+                        <h3>💡 技術的な発見・Tips</h3>
+                        <ul class="highlights-list">
+                            <li><strong>複数ボットの併用</strong>：メインのボットの週間トークン枠が足りなくなりそうなときは、別のボットに作業を振り分ける</li>
+                            <li><strong>懸賞の絞り込み</strong>：金額、ジャンル、地域で条件を指定し、1日あたりの件数を制限するとトークン消費を抑えられる</li>
+                            <li><strong>コンテキスト移行</strong>：書き出した背景や文体を人が確認・修正してから移行先に渡すと、精度が上がる</li>
+                            <li><strong>ライティング</strong>：取材メモや文字起こしをAIに整理してもらい、下書きの骨組みをもとに人が書き直す</li>
+                            <li><strong>GPUの活用</strong>：MuseからGoogle ColabのCLIを操作し、GPUを使える環境で処理させることができる</li>
+                        </ul>
+                    </div>
+
+                    <div class="vol1-decisions">
+                        <h3>📋 印象的な発言・気づき</h3>
+                        <ul class="decisions-list">
+                            <li>AIボットは、指示された作業をこなす段階から、予定や過去の情報をもとに先回りして提案する段階へ進んでいる</li>
+                            <li>文体や作業の前提をファイルとして蓄積すると、長く使うほど複利のように効果が出てくる</li>
+                            <li>同じ型のAI生成物が増えると、量産品と受け取られて価値を感じにくくなる</li>
+                            <li>ボットに応募や申し込みを任せる際は、権限と個人情報の範囲を先に決めておくことが大切</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
